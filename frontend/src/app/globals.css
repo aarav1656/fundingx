@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 4.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 158 82% 43%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --radius: 0.5rem;
+  }
+}
+
+body {
+  background-color: #050505;
+  color: #e4e4e7;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow: hidden;
+}
+
+/* Premium Utilities */
+@layer utilities {
+  .border-glow {
+    box-shadow: 0 0 15px -3px rgba(16, 185, 129, 0.2);
+  }
+
+  .border-glow-red {
+    box-shadow: 0 0 15px -3px rgba(239, 68, 68, 0.2);
+  }
+
+  .bg-grid {
+    background-size: 40px 40px;
+    background-image:
+      linear-gradient(to right, #111 1px, transparent 1px),
+      linear-gradient(to bottom, #111 1px, transparent 1px);
+  }
+
+  .glass-card {
+    background: rgba(10, 10, 15, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+  }
+
+  .premium-border {
+    border: 1px solid #1a1a1f;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+  }
+}
+
+/* Scrollbar refinement */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
+
+/* Chart container adjustments */
+.tv-lightweight-charts {
+  border-radius: 0 !important;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply bg-emerald-500 hover:bg-emerald-400 text-black font-bold py-2 px-4 rounded transition-all duration-200 active:scale-[0.98];
+}
+
+.btn-secondary {
+  @apply bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-2 px-4 rounded transition-all duration-200 active:scale-[0.98];
+}
+
+/* Table header styling */
+.table-head {
+  @apply text-[10px] uppercase tracking-wider text-zinc-500 font-bold py-2 px-4 border-b border-[#1a1a1f];
+}
